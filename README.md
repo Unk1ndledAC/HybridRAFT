@@ -258,6 +258,7 @@ HybridRAFT/
 - We thank the authors of [DCRNN](https://github.com/liyaguang/DCRNN) for the PEMS dataset preprocessing pipeline.
 - We thank the [RAFT](https://github.com/) authors for the retrieval-augmented forecasting backbone.
 - We thank the [TimesNet](https://github.com/thuml/TimesNet) authors for the period-reshaping insight.
+- This work was partially supported by Yunnan Fundamental Research Projects (grant No. 202401CF070189) and the National Natural Science Foundation of China (62566064).
 
 ## Citations
 
