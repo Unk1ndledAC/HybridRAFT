@@ -266,15 +266,14 @@ This paper has been accepted by *2026 IEEE International Conference on Systems, 
 
 ```bibtex
 @inproceedings{qiu2026hybridraft,
-  title={Hybrid Retrieval-Augmented Forecasting Network for Traffic Flow Prediction},
   author={Qiu, Jingxiang and Qu, Guanheng and Li, Jianrui and Liu, Jiangming},
-  booktitle={},
+  booktitle={2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)}, 
+  title={Hybrid Retrieval-Augmented Forecasting Network for Traffic Flow Prediction}, 
   year={2026},
-  address={Bellevue, WA, USA},
-  month={October},
-  url={},
-  doi={},
-  note={Accepted for publication},
+  volume={},
+  number={},
+  pages={1207-1212},
+  doi={10.1109/SMC63593.2026.11788594}
 }
 ```
 or
